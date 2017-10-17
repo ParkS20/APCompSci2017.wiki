@@ -27,8 +27,8 @@ public class Syllables{
     public static void Syllables()
     {
         String[] words = {"cat", "hello", "world", "tennis", "episcopal", "count", "learn", "denise", "state","statement","fruit",
-            "calculation","spite","spiteful","reservation",
-            "late","lately","extreme","expensive", "gooier"};
+        "calculation","spite","spiteful","reservation",
+        "late","lately","extreme","expensive"};
         int wordsLength = words.length;
         for(int i=0; i<wordsLength; i++)
             findSyllable(words[i]); 
